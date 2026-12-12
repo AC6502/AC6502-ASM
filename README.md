@@ -13,7 +13,7 @@ them on its eight LEDs, and four for the ACE. Each one is a directory with its o
 Seventeen small programs for the [AC6502 KIM](https://github.com/AC6502/AC6502-KIM), listed in the order they build
 on each other: each one's comments name the earlier program that shows the idea it reuses. Every one loads at `$0800`,
 starts from the keypad (`$0800` then `▲`), and returns to the KC Monitor or runs until `ESC`.
-[The KIM keypad](https://docs.ac6502.org/addons/kim) in the docs covers the keypad, the KC Monitor and the serial
+[The KIM keypad](https://docs.ac6502.org/kim) in the docs covers the keypad, the KC Monitor and the serial
 monitor that loads them.
 
 | Program | What it shows |
@@ -74,8 +74,7 @@ loaded from BASIC, [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) for a cart
 [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) and [AC6502-C](https://github.com/AC6502/AC6502-C) are the same
 kind of collection for BASIC and for C.
 
-AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
-[the family in the docs](https://docs.ac6502.org/family/).
+AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org).
 
 ## License
 
